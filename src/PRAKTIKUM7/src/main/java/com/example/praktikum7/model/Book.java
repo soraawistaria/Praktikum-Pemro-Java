@@ -4,7 +4,7 @@ public class Book {
     private int bookId;
     private String title;
     private String writer;
-    private int price;
+    private double price;
     private int stock;
 
     Book(int bookId, String title, String writer, int price, int stock) {
@@ -39,11 +39,11 @@ public class Book {
         this.writer = writer;
     }
 
-    public int getPrice() {
+    public double getPrice() {
         return price;
     }
 
-    public void setPrice(int price) {
+    public void setPrice(double price) {
         this.price = price;
     }
 
