@@ -9,7 +9,7 @@ public class Sale {
     private Customer customer;
     private Book book;
 
-    Sale(int saleId, int amount, double price, String date, Customer customer, Book book) {
+    public Sale(int saleId, int amount, double price, String date, Customer customer, Book book) {
         this.saleId = saleId;
         this.amount = amount;
         this.price = book.getPrice() * amount;

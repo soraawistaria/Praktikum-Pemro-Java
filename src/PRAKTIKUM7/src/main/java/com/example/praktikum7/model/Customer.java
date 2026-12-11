@@ -4,13 +4,13 @@ public class Customer {
     private int custId;
     private String name;
     private String email;
-    private String telp;
+    private String phone;
 
-    Customer(int custId, String name, String email, String telp) {
+    public Customer(int custId, String name, String email, String phone) {
         this.custId = custId;
         this.name = name;
         this.email = email;
-        this.telp = telp;
+        this.phone = phone;
     }
 
     public int getCustId() {
@@ -37,11 +37,11 @@ public class Customer {
         this.email = email;
     }
 
-    public String getTelp() {
-        return telp;
+    public String getPhone() {
+        return phone;
     }
 
-    public void setTelp(String telp) {
-        this.telp = telp;
+    public void setPhone(String phone) {
+        this.phone = phone;
     }
 }
