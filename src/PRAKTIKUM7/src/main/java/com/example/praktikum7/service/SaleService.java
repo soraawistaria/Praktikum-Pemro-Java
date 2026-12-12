@@ -1,5 +1,6 @@
 package com.example.praktikum7.service;
 
+
 import com.example.praktikum7.dao.SaleDao;
 import com.example.praktikum7.dao.impl.SaleDaoImpl;
 import com.example.praktikum7.model.Sale;

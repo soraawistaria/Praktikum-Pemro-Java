@@ -143,9 +143,6 @@ public class SaleController {
                     Date.valueOf(saleDateField.getValue()),
                     customerId,
                     bookId);
-            int newBookStock = selectedBook.getStock() - quantity;
-            selectedBook.setStock(newBookStock);
-            bookService.updateBook(selectedBook);
             saleService.addSale(sale);
             loadSale();
             clearFields();
