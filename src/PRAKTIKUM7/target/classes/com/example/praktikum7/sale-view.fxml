@@ -1,14 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
+<?import javafx.geometry.Insets?>
+<VBox spacing="15.0" xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.praktikum7.controller.SaleController"
+      prefHeight="400.0" prefWidth="600.0">
 
-</AnchorPane>
+    <padding>
+        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0"/>
+    </padding>
+
+    <GridPane hgap="15.0" vgap="10.0">
+        <Label text="Kuantitas" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <TextField fx:id="quantityField" prefWidth="220.0" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Label text="Total Harga" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <TextField fx:id="totalPriceField" prefWidth="220.0" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Label text="Tanggal Penjualan" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <DatePicker fx:id="saleDateField" prefWidth="220.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Label text="Pelanggan" GridPane.columnIndex="2" GridPane.rowIndex="0"/>
+        <ComboBox fx:id="customerComboBox" promptText="Pilih Pelanggan" prefWidth="220.0" GridPane.columnIndex="3" GridPane.rowIndex="0"/>
+
+        <Label text="Buku" GridPane.columnIndex="2" GridPane.rowIndex="1"/>
+        <ComboBox fx:id="bookComboBox" promptText="Pilih Buku" prefWidth="220.0" GridPane.columnIndex="3" GridPane.rowIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10.0">
+        <Button style="-fx-text-fill: #2e7d32;" text="Add" onAction="#handleAddSale" prefWidth="65.0"/>
+        <Button style="-fx-text-fill: #f9a825;" text="Edit" onAction="#handleEditSale" prefWidth="65.0"/>
+        <Button style="-fx-text-fill:#c62828;" text="Delete" onAction="#handleDeleteSale" prefWidth="65.0"/>
+    </HBox>
+
+    <TableView fx:id="saleTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="quantityColumn" text="Kuantitas" prefWidth="100.0"/>
+            <TableColumn fx:id="totalPriceColumn" text="Total Harga" prefWidth="120.0"/>
+            <TableColumn fx:id="saleDateColumn" text="Tanggal Penjualan" prefWidth="150.0"/>
+            <TableColumn fx:id="customerColumn" text="Pelanggan" prefWidth="150.0"/>
+            <TableColumn fx:id="bookColumn" text="Buku" prefWidth="150.0"/>
+        </columns>
+    </TableView>
+</VBox>

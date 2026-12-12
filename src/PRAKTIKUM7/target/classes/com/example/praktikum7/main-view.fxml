@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
 <?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
+<TabPane tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx"
+         xmlns:fx="http://javafx.com/fxml"
+         fx:controller="com.example.praktikum7.controller.MainController">
+    <Tab fx:id="customerTabContainer" text="Data Pelanggan">
+        <fx:include fx:id="customerTab" source="customer-view.fxml"/>
+    </Tab>
+    <Tab fx:id="bookTabContainer" text="Data Buku">
+        <fx:include fx:id="bookTab" source="book-view.fxml"/>
+    </Tab>
+    <Tab fx:id="saleTabContainer" text="Data Penjualan">
+        <fx:include fx:id="saleTab" source="sale-view.fxml"/>
+    </Tab>
 
-</AnchorPane>
+</TabPane>

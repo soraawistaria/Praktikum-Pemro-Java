@@ -3,14 +3,14 @@ package com.example.praktikum7.model;
 public class Book {
     private int bookId;
     private String title;
-    private String writer;
+    private String author;
     private double price;
     private int stock;
 
-    public Book(int bookId, String title, String writer, int price, int stock) {
+    public Book(int bookId, String title, String author, double price, int stock) {
         this.bookId = bookId;
         this.title = title;
-        this.writer = writer;
+        this.author = author;
         this.price = price;
         this.stock = stock;
     }
@@ -31,12 +31,12 @@ public class Book {
         this.title = title;
     }
 
-    public String getWriter() {
-        return writer;
+    public String getAuthor() {
+        return author;
     }
 
-    public void setWriter(String writer) {
-        this.writer = writer;
+    public void setAuthor(String author) {
+        this.author = author;
     }
 
     public double getPrice() {

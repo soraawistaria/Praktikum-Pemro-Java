@@ -1,20 +1,23 @@
 package com.example.praktikum7.model;
 
+import java.sql.Date;
+
 public class Sale {
     private int saleId;
-    private int amount;
-    private double price;
-    private String date;
+    private int quantity;
+    private double total_price;
+    private Date date;
 
-    private Customer customer;
-    private Book book;
+    private int custId;
+    private int bookId;
 
-    public Sale(int saleId, int amount, double price, String date, Customer customer, Book book) {
+    public Sale(int saleId, int quantity, double total_price, Date date, int custId, int bookId) {
         this.saleId = saleId;
-        this.amount = amount;
-        this.price = book.getPrice() * amount;
+        this.quantity = quantity;
+        this.total_price = total_price;
         this.date = date;
-        this.customer = customer;
+        this.custId = custId;
+        this.bookId = bookId;
     }
 
     public int getSaleId() {
@@ -25,27 +28,36 @@ public class Sale {
         this.saleId = saleId;
     }
 
-    public int getAmount() {
-        return amount;
+    public int getQuantity() {
+        return quantity;
     }
 
-    public void setAmount(int amount) {
-        this.amount = amount;
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
     }
 
-    public double getPrice() {
-        return price;
+    public double getTotal_price() {
+        return total_price;
     }
 
-    public void setPrice(double price) {
-        this.price = price;
+    public void setTotal_price(double total_price) {
+        this.total_price = total_price;
     }
 
-    public String getDate() {
+    public Date getDate() {
         return date;
     }
 
-    public void setDate(String date) {
+    public void setDate(Date date) {
         this.date = date;
     }
+
+    public int getCustId() {return custId;}
+
+    public int getBookId() {
+        return bookId;
+    }
+
+    public void setCustId(int custId) {this.custId = custId;}
+    public void setBookId(int bookId) {this.bookId = bookId;}
 }
