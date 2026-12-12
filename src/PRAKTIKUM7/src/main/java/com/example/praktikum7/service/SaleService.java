@@ -28,7 +28,7 @@ public class SaleService {
 
     public void validateSale(Sale sale) {
         if (sale.getQuantity() <= 0 || sale.getTotal_price() <= 0 || sale.getDate() == null || sale.getCustId() <= 0 || sale.getBookId() <= 0) {
-            throw new IllegalArgumentException("All Book fields must be filled");
+            throw new IllegalArgumentException("All Sale fields must be filled");
         }
     }
 }
