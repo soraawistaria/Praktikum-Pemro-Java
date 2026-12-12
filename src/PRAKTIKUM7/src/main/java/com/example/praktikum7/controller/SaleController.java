@@ -49,9 +49,9 @@ public class SaleController {
     public void initialize(){
         quantityColumn.setCellValueFactory(new PropertyValueFactory<>("quantity"));
         totalPriceColumn.setCellValueFactory(new PropertyValueFactory<>("total_price"));
-        saleDateColumn.setCellValueFactory(new PropertyValueFactory<>("sale_date"));
-        customerColumn.setCellValueFactory(new PropertyValueFactory<>("customer_id"));
-        bookColumn.setCellValueFactory(new PropertyValueFactory<>("book_id"));
+        saleDateColumn.setCellValueFactory(new PropertyValueFactory<>("date"));
+        customerColumn.setCellValueFactory(new PropertyValueFactory<>("custId"));
+        bookColumn.setCellValueFactory(new PropertyValueFactory<>("bookId"));
         customerColumn.setCellFactory(col -> new TableCell<Sale, Integer>() {
             @Override
             protected void updateItem(Integer customerId, boolean empty) {

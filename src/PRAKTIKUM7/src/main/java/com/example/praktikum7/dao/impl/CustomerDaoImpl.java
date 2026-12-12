@@ -35,7 +35,7 @@ public class CustomerDaoImpl implements CustomerDao {
 
             while (rs.next()) {
                 list.add(new Customer(
-                        rs.getInt("custId"),
+                        rs.getInt("customer_id"),
                         rs.getString("name"),
                         rs.getString("email"),
                         rs.getString("phone")
